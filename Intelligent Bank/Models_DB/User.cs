@@ -14,7 +14,7 @@ namespace Intelligent_Bank.Models_DB
         public string? LastName { get; set; }
         public string? Email { get; set; }
         public string? Password { get; set; }
-
         public string? DateBirth { get; set; }
+        public string? PIN { get; set; }
     }
 }
