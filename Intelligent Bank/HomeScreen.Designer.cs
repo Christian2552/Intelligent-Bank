@@ -37,7 +37,6 @@
             ClientSize = new Size(800, 450);
             Name = "HomeScreen";
             Text = "Intelligent-Bank";
-            Load += this.HomeScreen_Load;
             ResumeLayout(false);
         }
 
