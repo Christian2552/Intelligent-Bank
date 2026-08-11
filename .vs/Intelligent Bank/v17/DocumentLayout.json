@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Intelligent-Bank\\Intelligent Bank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54EB4C1E-0041-4A15-8726-E795B42A412F}|Intelligent Bank\\Intelligent Bank.csproj|c:\\users\\user\\desktop\\intelligent-bank\\intelligent bank\\intelligent bank\\homescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{54EB4C1E-0041-4A15-8726-E795B42A412F}|Intelligent Bank\\Intelligent Bank.csproj|solutionrelative:intelligent bank\\homescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EB4C1E-0041-4A15-8726-E795B42A412F}|Intelligent Bank\\Intelligent Bank.csproj|c:\\users\\user\\desktop\\intelligent-bank\\intelligent bank\\intelligent bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EB4C1E-0041-4A15-8726-E795B42A412F}|Intelligent Bank\\Intelligent Bank.csproj|solutionrelative:intelligent bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54EB4C1E-0041-4A15-8726-E795B42A412F}|Intelligent Bank\\Intelligent Bank.csproj|c:\\users\\user\\desktop\\intelligent-bank\\intelligent bank\\intelligent bank\\homescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54EB4C1E-0041-4A15-8726-E795B42A412F}|Intelligent Bank\\Intelligent Bank.csproj|solutionrelative:intelligent bank\\homescreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Intelligent-Bank\\Intelligent Bank\\Intelligent Bank\\Program.cs",
+              "RelativeDocumentMoniker": "Intelligent Bank\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Intelligent-Bank\\Intelligent Bank\\Intelligent Bank\\Program.cs",
+              "RelativeToolTip": "Intelligent Bank\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T16:26:40.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeScreen.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Intelligent-Bank\\Intelligent Bank\\Intelligent Bank\\HomeScreen.cs",
+              "RelativeDocumentMoniker": "Intelligent Bank\\HomeScreen.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Intelligent-Bank\\Intelligent Bank\\Intelligent Bank\\HomeScreen.cs",
+              "RelativeToolTip": "Intelligent Bank\\HomeScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T16:25:28.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeScreen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Intelligent-Bank\\Intelligent Bank\\Intelligent Bank\\HomeScreen.cs",
+              "RelativeDocumentMoniker": "Intelligent Bank\\HomeScreen.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Intelligent-Bank\\Intelligent Bank\\Intelligent Bank\\HomeScreen.cs [Design]",
+              "RelativeToolTip": "Intelligent Bank\\HomeScreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T16:24:09.211Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
