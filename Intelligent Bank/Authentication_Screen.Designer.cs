@@ -45,6 +45,8 @@
             Continue_btnLog = new Button();
             panel1 = new Panel();
             panel2 = new Panel();
+            DateBirth = new DateTimePicker();
+            DateBirth_Label = new Label();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -53,7 +55,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 30F, FontStyle.Bold);
             label1.ForeColor = SystemColors.ButtonFace;
-            label1.Location = new Point(147, 22);
+            label1.Location = new Point(212, 23);
             label1.Name = "label1";
             label1.Size = new Size(323, 54);
             label1.TabIndex = 1;
@@ -61,7 +63,7 @@
             // 
             // SignUp_Btn
             // 
-            SignUp_Btn.Location = new Point(176, 365);
+            SignUp_Btn.Location = new Point(243, 361);
             SignUp_Btn.Name = "SignUp_Btn";
             SignUp_Btn.Size = new Size(117, 40);
             SignUp_Btn.TabIndex = 2;
@@ -71,7 +73,7 @@
             // 
             // SignIn_Btn
             // 
-            SignIn_Btn.Location = new Point(324, 365);
+            SignIn_Btn.Location = new Point(391, 361);
             SignIn_Btn.Name = "SignIn_Btn";
             SignIn_Btn.Size = new Size(117, 40);
             SignIn_Btn.TabIndex = 3;
@@ -81,7 +83,7 @@
             // 
             // FirstName_box
             // 
-            FirstName_box.Location = new Point(176, 160);
+            FirstName_box.Location = new Point(75, 142);
             FirstName_box.Name = "FirstName_box";
             FirstName_box.Size = new Size(265, 23);
             FirstName_box.TabIndex = 4;
@@ -89,7 +91,7 @@
             // 
             // LastName_box
             // 
-            LastName_box.Location = new Point(176, 198);
+            LastName_box.Location = new Point(459, 139);
             LastName_box.Name = "LastName_box";
             LastName_box.Size = new Size(265, 23);
             LastName_box.TabIndex = 5;
@@ -97,7 +99,7 @@
             // 
             // Email_box
             // 
-            Email_box.Location = new Point(176, 239);
+            Email_box.Location = new Point(243, 229);
             Email_box.Name = "Email_box";
             Email_box.Size = new Size(265, 23);
             Email_box.TabIndex = 6;
@@ -105,7 +107,7 @@
             // 
             // Password_box
             // 
-            Password_box.Location = new Point(176, 283);
+            Password_box.Location = new Point(243, 275);
             Password_box.Name = "Password_box";
             Password_box.Size = new Size(265, 23);
             Password_box.TabIndex = 7;
@@ -113,7 +115,7 @@
             // 
             // Rep_Password_box
             // 
-            Rep_Password_box.Location = new Point(176, 323);
+            Rep_Password_box.Location = new Point(243, 315);
             Rep_Password_box.Name = "Rep_Password_box";
             Rep_Password_box.Size = new Size(265, 23);
             Rep_Password_box.TabIndex = 8;
@@ -123,7 +125,7 @@
             // 
             FN_label.AutoSize = true;
             FN_label.ForeColor = SystemColors.ButtonFace;
-            FN_label.Location = new Point(106, 163);
+            FN_label.Location = new Point(5, 145);
             FN_label.Name = "FN_label";
             FN_label.Size = new Size(64, 15);
             FN_label.TabIndex = 9;
@@ -134,7 +136,7 @@
             // 
             LN_label.AutoSize = true;
             LN_label.ForeColor = SystemColors.ButtonFace;
-            LN_label.Location = new Point(107, 206);
+            LN_label.Location = new Point(390, 142);
             LN_label.Name = "LN_label";
             LN_label.Size = new Size(63, 15);
             LN_label.TabIndex = 10;
@@ -145,7 +147,7 @@
             // 
             Email_label.AutoSize = true;
             Email_label.ForeColor = SystemColors.ButtonFace;
-            Email_label.Location = new Point(132, 247);
+            Email_label.Location = new Point(199, 237);
             Email_label.Name = "Email_label";
             Email_label.Size = new Size(36, 15);
             Email_label.TabIndex = 11;
@@ -156,7 +158,7 @@
             // 
             Password_label.AutoSize = true;
             Password_label.ForeColor = SystemColors.ButtonFace;
-            Password_label.Location = new Point(107, 286);
+            Password_label.Location = new Point(174, 278);
             Password_label.Name = "Password_label";
             Password_label.Size = new Size(57, 15);
             Password_label.TabIndex = 12;
@@ -167,7 +169,7 @@
             // 
             RepPassword_label.AutoSize = true;
             RepPassword_label.ForeColor = SystemColors.ButtonFace;
-            RepPassword_label.Location = new Point(74, 326);
+            RepPassword_label.Location = new Point(141, 318);
             RepPassword_label.Name = "RepPassword_label";
             RepPassword_label.Size = new Size(96, 15);
             RepPassword_label.TabIndex = 13;
@@ -176,7 +178,7 @@
             // 
             // Continue_btnReg
             // 
-            Continue_btnReg.Location = new Point(176, 365);
+            Continue_btnReg.Location = new Point(243, 361);
             Continue_btnReg.Name = "Continue_btnReg";
             Continue_btnReg.Size = new Size(117, 40);
             Continue_btnReg.TabIndex = 14;
@@ -187,7 +189,7 @@
             // 
             // Continue_btnLog
             // 
-            Continue_btnLog.Location = new Point(324, 365);
+            Continue_btnLog.Location = new Point(391, 361);
             Continue_btnLog.Name = "Continue_btnLog";
             Continue_btnLog.Size = new Size(117, 40);
             Continue_btnLog.TabIndex = 15;
@@ -202,23 +204,44 @@
             panel1.Controls.Add(label1);
             panel1.Location = new Point(0, 1);
             panel1.Name = "panel1";
-            panel1.Size = new Size(620, 114);
+            panel1.Size = new Size(739, 114);
             panel1.TabIndex = 16;
             // 
             // panel2
             // 
             panel2.BackColor = Color.RoyalBlue;
-            panel2.Location = new Point(0, 476);
+            panel2.Location = new Point(0, 516);
             panel2.Name = "panel2";
-            panel2.Size = new Size(620, 114);
+            panel2.Size = new Size(739, 114);
             panel2.TabIndex = 17;
+            // 
+            // DateBirth
+            // 
+            DateBirth.Location = new Point(280, 191);
+            DateBirth.Name = "DateBirth";
+            DateBirth.Size = new Size(200, 23);
+            DateBirth.TabIndex = 18;
+            DateBirth.Visible = false;
+            // 
+            // DateBirth_Label
+            // 
+            DateBirth_Label.AutoSize = true;
+            DateBirth_Label.ForeColor = SystemColors.ButtonFace;
+            DateBirth_Label.Location = new Point(218, 197);
+            DateBirth_Label.Name = "DateBirth_Label";
+            DateBirth_Label.Size = new Size(56, 15);
+            DateBirth_Label.TabIndex = 19;
+            DateBirth_Label.Text = "DateBirth";
+            DateBirth_Label.Visible = false;
             // 
             // Authentication_Screen
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.SteelBlue;
-            ClientSize = new Size(619, 586);
+            ClientSize = new Size(736, 628);
+            Controls.Add(DateBirth_Label);
+            Controls.Add(DateBirth);
             Controls.Add(panel2);
             Controls.Add(panel1);
             Controls.Add(Continue_btnLog);
@@ -264,5 +287,7 @@
         private Button Continue_btnLog;
         private Panel panel1;
         private Panel panel2;
+        private DateTimePicker DateBirth;
+        private Label DateBirth_Label;
     }
 }
