@@ -32,6 +32,9 @@ namespace Intelligent_Bank
 
             RepPassword_label.Visible = true;
             Rep_Password_box.Visible = true;
+
+            PIN_LABEL.Visible = true;
+            PIN_BOX.Visible = true;
         }
 
         //visibility for Login buttons
@@ -57,28 +60,34 @@ namespace Intelligent_Bank
 
             RepPassword_label.Visible = false;
             Rep_Password_box.Visible = false;
+
+            PIN_LABEL.Visible = false;
+            PIN_BOX.Visible = false;
         }
 
         private void Continue_btnLog_Click(object sender, EventArgs e)
         {
-            User user = new User();
+            User NewUser = new User();
 
-            user.Email = Email_box.Text;
-            user.Password = Password_box.Text;
+            NewUser.Email = Email_box.Text;
+            NewUser.Passwrd = Password_box.Text;
+
+            NewUser.Login();
         }
 
         private void Continue_btnReg_Click(object sender, EventArgs e)
         {
-            User user = new User();
+            User NewUser = new User();
 
-            user.FirstName = FirstName_box.Text;
-            user.LastName = LastName_box.Text;
-            user.Email = Email_box.Text;
-            user.Password = Password_box.Text;
-            user.Rep_Password = Rep_Password_box.Text;
-            user.DateBirth = DateBirth.Value.Date;
+            NewUser.FirstName = FirstName_box.Text;
+            NewUser.LastName = LastName_box.Text;
+            NewUser.PIN = PIN_BOX.Text;
+            NewUser.Email = Email_box.Text;
+            NewUser.Passwrd = Password_box.Text;
+            NewUser.Rep_Password = Rep_Password_box.Text;
+            NewUser.DateBirth = DateBirth.Value.Date;
 
-            user.Register();
+            NewUser.Register();
 
 
 

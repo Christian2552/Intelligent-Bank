@@ -47,6 +47,8 @@
             panel2 = new Panel();
             DateBirth = new DateTimePicker();
             DateBirth_Label = new Label();
+            PIN_BOX = new TextBox();
+            PIN_LABEL = new Label();
             panel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -63,7 +65,7 @@
             // 
             // SignUp_Btn
             // 
-            SignUp_Btn.Location = new Point(243, 361);
+            SignUp_Btn.Location = new Point(243, 391);
             SignUp_Btn.Name = "SignUp_Btn";
             SignUp_Btn.Size = new Size(117, 40);
             SignUp_Btn.TabIndex = 2;
@@ -73,7 +75,7 @@
             // 
             // SignIn_Btn
             // 
-            SignIn_Btn.Location = new Point(391, 361);
+            SignIn_Btn.Location = new Point(391, 391);
             SignIn_Btn.Name = "SignIn_Btn";
             SignIn_Btn.Size = new Size(117, 40);
             SignIn_Btn.TabIndex = 3;
@@ -178,7 +180,7 @@
             // 
             // Continue_btnReg
             // 
-            Continue_btnReg.Location = new Point(243, 361);
+            Continue_btnReg.Location = new Point(243, 391);
             Continue_btnReg.Name = "Continue_btnReg";
             Continue_btnReg.Size = new Size(117, 40);
             Continue_btnReg.TabIndex = 14;
@@ -189,7 +191,7 @@
             // 
             // Continue_btnLog
             // 
-            Continue_btnLog.Location = new Point(391, 361);
+            Continue_btnLog.Location = new Point(391, 391);
             Continue_btnLog.Name = "Continue_btnLog";
             Continue_btnLog.Size = new Size(117, 40);
             Continue_btnLog.TabIndex = 15;
@@ -234,12 +236,33 @@
             DateBirth_Label.Text = "DateBirth";
             DateBirth_Label.Visible = false;
             // 
+            // PIN_BOX
+            // 
+            PIN_BOX.Location = new Point(243, 350);
+            PIN_BOX.Name = "PIN_BOX";
+            PIN_BOX.Size = new Size(265, 23);
+            PIN_BOX.TabIndex = 20;
+            PIN_BOX.Visible = false;
+            // 
+            // PIN_LABEL
+            // 
+            PIN_LABEL.AutoSize = true;
+            PIN_LABEL.ForeColor = SystemColors.ButtonFace;
+            PIN_LABEL.Location = new Point(199, 353);
+            PIN_LABEL.Name = "PIN_LABEL";
+            PIN_LABEL.Size = new Size(26, 15);
+            PIN_LABEL.TabIndex = 21;
+            PIN_LABEL.Text = "PIN";
+            PIN_LABEL.Visible = false;
+            // 
             // Authentication_Screen
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.SteelBlue;
             ClientSize = new Size(736, 628);
+            Controls.Add(PIN_LABEL);
+            Controls.Add(PIN_BOX);
             Controls.Add(DateBirth_Label);
             Controls.Add(DateBirth);
             Controls.Add(panel2);
@@ -289,5 +312,7 @@
         private Panel panel2;
         private DateTimePicker DateBirth;
         private Label DateBirth_Label;
+        private TextBox PIN_BOX;
+        private Label PIN_LABEL;
     }
 }

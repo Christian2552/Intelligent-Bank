@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -11,20 +12,24 @@ namespace Intelligent_Bank.Models_DB
     //User table 
     public class User
     {
-        public int Id { get; set; }
+        public int UserID { get; set; }
         public string? FirstName { get; set; }
         public string? LastName { get; set; }
         public string? Email { get; set; }
-        public string? Password { get; set; }
+        public string? Passwrd { get; set; }
+
+        [NotMapped] //does not bellong in db
         public string? Rep_Password { get; set; }
+        
         public DateTime DateBirth { get; set; }
-        public DateTime DateCreated { get; set; } = DateTime.Now;
+        public DateTime CreatedAT { get; set; } = DateTime.Now;
         public string? PIN { get; set; }
 
+        
 
         public void Register()
         {
-            bool[] hasErrors = new bool[6];
+           bool[] hasErrors = new bool[7];
 
             if (string.IsNullOrEmpty(FirstName) || FirstName.Length < 2 || FirstName.Length > 15)
             {
@@ -36,45 +41,100 @@ namespace Intelligent_Bank.Models_DB
                 hasErrors[1] = true;
             }
 
-            if (string.IsNullOrEmpty(Email) || !Email.EndsWith("@gmail.com"))
+            if (string.IsNullOrEmpty(PIN) || !int.TryParse(PIN, out _) || PIN.Length != 4)
             {
                 hasErrors[2] = true;
+
             }
 
-            if (string.IsNullOrEmpty(Password) || Password.Length < 8)
+            if (string.IsNullOrEmpty(Email) || !Email.EndsWith("@gmail.com"))
             {
                 hasErrors[3] = true;
             }
 
-            if (Password != Rep_Password)
+            if (string.IsNullOrEmpty(Passwrd) || Passwrd.Length < 8)
             {
                 hasErrors[4] = true;
             }
 
-            if (DateBirth > DateTime.Today.AddYears(-18))
+            if (Passwrd != Rep_Password)
             {
                 hasErrors[5] = true;
+            }
+
+            if (DateBirth > DateTime.Today.AddYears(-18))
+            {
+                hasErrors[6] = true;
             }
 
             // Check for errors
             if (!hasErrors.Contains(true))
             {
-                // Тук вече се праща в DB!
+                using (var db = new BankDbContext())
+                {
+
+                    bool emailExists = db.user.Any(u => u.Email == Email);
+
+                    if (emailExists)
+                    {
+                        MessageBox.Show("Already made Account with this Email!",
+                                        "Denied Entry",
+                                        MessageBoxButtons.OK,
+                                        MessageBoxIcon.Warning);
+                        return; 
+                    }
+
+                    db.user.Add(this);
+                    db.SaveChanges();
+
+                    MessageBox.Show("Registration completed!",
+                                    "Intelligent Bank",
+                                    MessageBoxButtons.OK,
+                                    MessageBoxIcon.Information);
+                }
+
             }
             else
             {
                 //Print the errors
                 string errorMessage = (hasErrors[0] ? "• Please insert FirstName from 2 to 15 MAX symbols\n" : "")
                                     + (hasErrors[1] ? "• Please insert LastName from 2 to 15 MAX symbols\n" : "")
-                                    + (hasErrors[2] ? "• Email must end with @gmail.com\n" : "")
-                                    + (hasErrors[3] ? "• Password should be more than 8 symbols\n" : "")
-                                    + (hasErrors[4] ? "• Password and Repeat Password are not the same\n" : "")
-                                    + (hasErrors[5] ? "• You need to be at least 18 years old to continue\n" : "");
+                                    + (hasErrors[2] ? "• Enter 4 digits\n" : "")
+                                    + (hasErrors[3] ? "• Email must end with @gmail.com\n" : "")
+                                    + (hasErrors[4] ? "• Password should be more than 8 symbols\n" : "")
+                                    + (hasErrors[5] ? "• Password and Repeat Password are not the same\n" : "")
+                                    + (hasErrors[6] ? "• You need to be at least 18 years old to continue\n" : "");
 
                 MessageBox.Show(errorMessage,
                                 "Denied Entry",
                                 MessageBoxButtons.OK,
                                 MessageBoxIcon.Warning);
+            }
+        }
+
+
+        public bool Login()
+        {
+            if (string.IsNullOrEmpty(Email) || string.IsNullOrEmpty(Passwrd))
+            {
+                MessageBox.Show("Please enter Email and Password!", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+
+            using (var db = new BankDbContext())
+            {
+                var user = db.user.FirstOrDefault(u => u.Email == Email && u.Passwrd == Passwrd);
+
+                if (user != null)
+                {
+                    MessageBox.Show($"Welcome back, {user.FirstName}!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    return true;
+                }
+                else
+                {
+                    MessageBox.Show("Invalid Email or Password!", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return false;
+                }
             }
         }
     }
