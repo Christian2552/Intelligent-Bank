@@ -1,16 +1,18 @@
+using Intelligent_Bank.Models_DB;
+
 namespace Intelligent_Bank
 {
-    public partial class HomeScreen : Form
+    public partial class Authentication_Screen : Form
     {
-        public HomeScreen()
+        public Authentication_Screen()
         {
             InitializeComponent();
         }
 
         private void SignUp_Btn_Click(object sender, EventArgs e)
         {
-            Continue_btn.Visible = false;
-            Continue_btn1.Visible = true;
+            Continue_btnLog.Visible = false;
+            Continue_btnReg.Visible = true;
 
             FN_label.Visible = true;
             FirstName_box.Visible = true;
@@ -30,8 +32,8 @@ namespace Intelligent_Bank
 
         private void SignIn_Btn_Click(object sender, EventArgs e)
         {
-            Continue_btn.Visible = true;
-            Continue_btn1.Visible = false;
+            Continue_btnLog.Visible = true;
+            Continue_btnReg.Visible = false;
 
             FN_label.Visible = false;
             FirstName_box.Visible = false;
@@ -49,9 +51,14 @@ namespace Intelligent_Bank
             Rep_Password_box.Visible = false;
         }
 
-        private void Continue_btn_Click(object sender, EventArgs e)
+        private void Continue_btnLog_Click(object sender, EventArgs e)
         {
-           
+            
+        }
+
+        private void Continue_btnReg_Click(object sender, EventArgs e)
+        {
+            User user = new User();
         }
     }
 }

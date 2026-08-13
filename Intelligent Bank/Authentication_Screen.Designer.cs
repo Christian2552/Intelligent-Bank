@@ -1,6 +1,6 @@
 ﻿namespace Intelligent_Bank
 {
-    partial class HomeScreen
+    partial class Authentication_Screen
     {
         /// <summary>
         ///  Required designer variable.
@@ -41,23 +41,27 @@
             Email_label = new Label();
             Password_label = new Label();
             RepPassword_label = new Label();
-            Continue_btn1 = new Button();
-            Continue_btn = new Button();
+            Continue_btnReg = new Button();
+            Continue_btnLog = new Button();
+            panel1 = new Panel();
+            panel2 = new Panel();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 24.75F, FontStyle.Bold, GraphicsUnit.Point, 204);
-            label1.Location = new Point(166, 60);
+            label1.Font = new Font("Segoe UI", 30F, FontStyle.Bold);
+            label1.ForeColor = SystemColors.ButtonFace;
+            label1.Location = new Point(147, 22);
             label1.Name = "label1";
-            label1.Size = new Size(265, 45);
+            label1.Size = new Size(323, 54);
             label1.TabIndex = 1;
             label1.Text = "Intelligent Bank";
             // 
             // SignUp_Btn
             // 
-            SignUp_Btn.Location = new Point(166, 344);
+            SignUp_Btn.Location = new Point(176, 365);
             SignUp_Btn.Name = "SignUp_Btn";
             SignUp_Btn.Size = new Size(117, 40);
             SignUp_Btn.TabIndex = 2;
@@ -67,7 +71,7 @@
             // 
             // SignIn_Btn
             // 
-            SignIn_Btn.Location = new Point(314, 344);
+            SignIn_Btn.Location = new Point(324, 365);
             SignIn_Btn.Name = "SignIn_Btn";
             SignIn_Btn.Size = new Size(117, 40);
             SignIn_Btn.TabIndex = 3;
@@ -77,7 +81,7 @@
             // 
             // FirstName_box
             // 
-            FirstName_box.Location = new Point(166, 139);
+            FirstName_box.Location = new Point(176, 160);
             FirstName_box.Name = "FirstName_box";
             FirstName_box.Size = new Size(265, 23);
             FirstName_box.TabIndex = 4;
@@ -85,7 +89,7 @@
             // 
             // LastName_box
             // 
-            LastName_box.Location = new Point(166, 177);
+            LastName_box.Location = new Point(176, 198);
             LastName_box.Name = "LastName_box";
             LastName_box.Size = new Size(265, 23);
             LastName_box.TabIndex = 5;
@@ -93,7 +97,7 @@
             // 
             // Email_box
             // 
-            Email_box.Location = new Point(166, 218);
+            Email_box.Location = new Point(176, 239);
             Email_box.Name = "Email_box";
             Email_box.Size = new Size(265, 23);
             Email_box.TabIndex = 6;
@@ -101,7 +105,7 @@
             // 
             // Password_box
             // 
-            Password_box.Location = new Point(166, 262);
+            Password_box.Location = new Point(176, 283);
             Password_box.Name = "Password_box";
             Password_box.Size = new Size(265, 23);
             Password_box.TabIndex = 7;
@@ -109,7 +113,7 @@
             // 
             // Rep_Password_box
             // 
-            Rep_Password_box.Location = new Point(166, 302);
+            Rep_Password_box.Location = new Point(176, 323);
             Rep_Password_box.Name = "Rep_Password_box";
             Rep_Password_box.Size = new Size(265, 23);
             Rep_Password_box.TabIndex = 8;
@@ -118,7 +122,8 @@
             // FN_label
             // 
             FN_label.AutoSize = true;
-            FN_label.Location = new Point(96, 142);
+            FN_label.ForeColor = SystemColors.ButtonFace;
+            FN_label.Location = new Point(106, 163);
             FN_label.Name = "FN_label";
             FN_label.Size = new Size(64, 15);
             FN_label.TabIndex = 9;
@@ -128,7 +133,8 @@
             // LN_label
             // 
             LN_label.AutoSize = true;
-            LN_label.Location = new Point(97, 185);
+            LN_label.ForeColor = SystemColors.ButtonFace;
+            LN_label.Location = new Point(107, 206);
             LN_label.Name = "LN_label";
             LN_label.Size = new Size(63, 15);
             LN_label.TabIndex = 10;
@@ -138,7 +144,8 @@
             // Email_label
             // 
             Email_label.AutoSize = true;
-            Email_label.Location = new Point(122, 226);
+            Email_label.ForeColor = SystemColors.ButtonFace;
+            Email_label.Location = new Point(132, 247);
             Email_label.Name = "Email_label";
             Email_label.Size = new Size(36, 15);
             Email_label.TabIndex = 11;
@@ -148,7 +155,8 @@
             // Password_label
             // 
             Password_label.AutoSize = true;
-            Password_label.Location = new Point(97, 265);
+            Password_label.ForeColor = SystemColors.ButtonFace;
+            Password_label.Location = new Point(107, 286);
             Password_label.Name = "Password_label";
             Password_label.Size = new Size(57, 15);
             Password_label.TabIndex = 12;
@@ -158,41 +166,63 @@
             // RepPassword_label
             // 
             RepPassword_label.AutoSize = true;
-            RepPassword_label.Location = new Point(64, 305);
+            RepPassword_label.ForeColor = SystemColors.ButtonFace;
+            RepPassword_label.Location = new Point(74, 326);
             RepPassword_label.Name = "RepPassword_label";
             RepPassword_label.Size = new Size(96, 15);
             RepPassword_label.TabIndex = 13;
             RepPassword_label.Text = "Repeat Password";
             RepPassword_label.Visible = false;
             // 
-            // Continue_btn1
+            // Continue_btnReg
             // 
-            Continue_btn1.Location = new Point(166, 344);
-            Continue_btn1.Name = "Continue_btn1";
-            Continue_btn1.Size = new Size(117, 40);
-            Continue_btn1.TabIndex = 14;
-            Continue_btn1.Text = "Continue";
-            Continue_btn1.UseVisualStyleBackColor = true;
-            Continue_btn1.Visible = false;
+            Continue_btnReg.Location = new Point(176, 365);
+            Continue_btnReg.Name = "Continue_btnReg";
+            Continue_btnReg.Size = new Size(117, 40);
+            Continue_btnReg.TabIndex = 14;
+            Continue_btnReg.Text = "Continue";
+            Continue_btnReg.UseVisualStyleBackColor = true;
+            Continue_btnReg.Visible = false;
+            Continue_btnReg.Click += Continue_btnReg_Click;
             // 
-            // Continue_btn
+            // Continue_btnLog
             // 
-            Continue_btn.Location = new Point(314, 344);
-            Continue_btn.Name = "Continue_btn";
-            Continue_btn.Size = new Size(117, 40);
-            Continue_btn.TabIndex = 15;
-            Continue_btn.Text = "Continue";
-            Continue_btn.UseVisualStyleBackColor = true;
-            Continue_btn.Visible = false;
-            Continue_btn.Click += Continue_btn_Click;
+            Continue_btnLog.Location = new Point(324, 365);
+            Continue_btnLog.Name = "Continue_btnLog";
+            Continue_btnLog.Size = new Size(117, 40);
+            Continue_btnLog.TabIndex = 15;
+            Continue_btnLog.Text = "Continue";
+            Continue_btnLog.UseVisualStyleBackColor = true;
+            Continue_btnLog.Visible = false;
+            Continue_btnLog.Click += Continue_btnLog_Click;
             // 
-            // HomeScreen
+            // panel1
+            // 
+            panel1.BackColor = Color.RoyalBlue;
+            panel1.Controls.Add(label1);
+            panel1.Location = new Point(0, 1);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(620, 114);
+            panel1.TabIndex = 16;
+            // 
+            // panel2
+            // 
+            panel2.BackColor = Color.RoyalBlue;
+            panel2.Location = new Point(0, 476);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(620, 114);
+            panel2.TabIndex = 17;
+            // 
+            // Authentication_Screen
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.SteelBlue;
             ClientSize = new Size(619, 586);
-            Controls.Add(Continue_btn);
-            Controls.Add(Continue_btn1);
+            Controls.Add(panel2);
+            Controls.Add(panel1);
+            Controls.Add(Continue_btnLog);
+            Controls.Add(Continue_btnReg);
             Controls.Add(RepPassword_label);
             Controls.Add(Password_label);
             Controls.Add(Email_label);
@@ -205,9 +235,13 @@
             Controls.Add(FirstName_box);
             Controls.Add(SignIn_Btn);
             Controls.Add(SignUp_Btn);
-            Controls.Add(label1);
-            Name = "HomeScreen";
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "Authentication_Screen";
+            ShowIcon = false;
             Text = "Intelligent-Bank";
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -226,7 +260,9 @@
         private Label Email_label;
         private Label Password_label;
         private Label RepPassword_label;
-        private Button Continue_btn1;
-        private Button Continue_btn;
+        private Button Continue_btnReg;
+        private Button Continue_btnLog;
+        private Panel panel1;
+        private Panel panel2;
     }
 }
