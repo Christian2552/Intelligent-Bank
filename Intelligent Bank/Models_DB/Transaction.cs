@@ -1,14 +1,12 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Intelligent_Bank.Models_DB
 {
-    //Transaction table
     public class Transaction
     {
+        [Key]
         public int TransactionId { get; set; }
         public int SenderAccountId { get; set; }
         public int ReceiverAccountId { get; set; }

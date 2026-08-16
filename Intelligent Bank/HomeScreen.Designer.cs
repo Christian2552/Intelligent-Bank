@@ -34,7 +34,7 @@
             label1 = new Label();
             SideBar = new Panel();
             Exit = new Button();
-            History = new Button();
+            Reset_Transfer_History = new Button();
             Currency = new Button();
             Profile = new Button();
             panel3 = new Panel();
@@ -100,7 +100,7 @@
             // 
             SideBar.BackColor = Color.RoyalBlue;
             SideBar.Controls.Add(Exit);
-            SideBar.Controls.Add(History);
+            SideBar.Controls.Add(Reset_Transfer_History);
             SideBar.Controls.Add(Currency);
             SideBar.Controls.Add(Profile);
             SideBar.Dock = DockStyle.Left;
@@ -117,15 +117,17 @@
             Exit.TabIndex = 22;
             Exit.Text = "Exit";
             Exit.UseVisualStyleBackColor = true;
+            Exit.Click += Exit_Click;
             // 
-            // History
+            // Reset_Transfer_History
             // 
-            History.Location = new Point(21, 247);
-            History.Name = "History";
-            History.Size = new Size(97, 54);
-            History.TabIndex = 21;
-            History.Text = "History";
-            History.UseVisualStyleBackColor = true;
+            Reset_Transfer_History.Location = new Point(21, 247);
+            Reset_Transfer_History.Name = "Reset_Transfer_History";
+            Reset_Transfer_History.Size = new Size(97, 54);
+            Reset_Transfer_History.TabIndex = 21;
+            Reset_Transfer_History.Text = "Reset History";
+            Reset_Transfer_History.UseVisualStyleBackColor = true;
+            Reset_Transfer_History.Click += Reset_Transfer_History_Click;
             // 
             // Currency
             // 
@@ -221,6 +223,7 @@
             Deposit.TabIndex = 23;
             Deposit.Text = "+ Deposit";
             Deposit.UseVisualStyleBackColor = true;
+            Deposit.Click += Deposit_Click;
             // 
             // Transfer
             // 
@@ -230,6 +233,7 @@
             Transfer.TabIndex = 24;
             Transfer.Text = "Transfer";
             Transfer.UseVisualStyleBackColor = true;
+            Transfer.Click += Transfer_Click;
             // 
             // Convert
             // 
@@ -296,7 +300,7 @@
         private Label AccountName;
         private Panel SideBar;
         private Button Exit;
-        private Button History;
+        private Button Reset_Transfer_History;
         private Button Currency;
         private Button Profile;
         private Panel panel3;
