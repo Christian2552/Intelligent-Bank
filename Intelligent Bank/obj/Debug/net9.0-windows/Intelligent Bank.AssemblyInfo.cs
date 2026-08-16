@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Intelligent Bank")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52db508e78a9666267ba8d12b22b6aa2d703924d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7802773bd858dfec63d61fe0406f41d9fc804622")]
 [assembly: System.Reflection.AssemblyProductAttribute("Intelligent Bank")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Intelligent Bank")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

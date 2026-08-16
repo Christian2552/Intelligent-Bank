@@ -4,5 +4,8 @@
     <Compile Update="Authentication_Screen.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="HomeScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

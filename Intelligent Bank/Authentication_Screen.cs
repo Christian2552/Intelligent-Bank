@@ -72,7 +72,14 @@ namespace Intelligent_Bank
             NewUser.Email = Email_box.Text;
             NewUser.Passwrd = Password_box.Text;
 
-            NewUser.Login();
+                if (NewUser.Login())
+                {
+                    Authentication_Screen authentication_Screen = new Authentication_Screen();
+                    this.Hide();
+                    HomeScreen homeScreen = new HomeScreen(NewUser);
+                    homeScreen.Show();
+
+                }
         }
 
         private void Continue_btnReg_Click(object sender, EventArgs e)
@@ -87,7 +94,14 @@ namespace Intelligent_Bank
             NewUser.Rep_Password = Rep_Password_box.Text;
             NewUser.DateBirth = DateBirth.Value.Date;
 
-            NewUser.Register();
+            if (NewUser.Register())
+            {
+                Authentication_Screen authentication_Screen = new Authentication_Screen();
+                this.Hide();
+                HomeScreen homeScreen = new HomeScreen(NewUser);
+                homeScreen.Show();
+
+            }
 
 
 

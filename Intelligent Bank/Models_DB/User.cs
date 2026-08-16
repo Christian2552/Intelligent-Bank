@@ -27,7 +27,7 @@ namespace Intelligent_Bank.Models_DB
 
         
 
-        public void Register()
+        public bool Register()
         {
            bool[] hasErrors = new bool[7];
 
@@ -77,20 +77,38 @@ namespace Intelligent_Bank.Models_DB
 
                     if (emailExists)
                     {
-                        MessageBox.Show("Already made Account with this Email!",
+                        MessageBox.Show("Already made Account with it!",
                                         "Denied Entry",
                                         MessageBoxButtons.OK,
                                         MessageBoxIcon.Warning);
-                        return; 
+                        return false; 
                     }
 
                     db.user.Add(this);
+                    db.SaveChanges();
+
+
+                    //for generating random IBAN
+                    Random random = new Random();
+                    string generatedIBAN = $"BG80INTB8000{random.Next(100000000, 999999999)}";
+
+
+                    BankAccount newAcc = new BankAccount
+                    {
+                        IBAN = generatedIBAN,
+                        Balance = 0.00m,
+                        Currency = "BGN",
+                        UserID = this.UserID 
+                    };
+
+                    db.bankaccount.Add(newAcc);
                     db.SaveChanges();
 
                     MessageBox.Show("Registration completed!",
                                     "Intelligent Bank",
                                     MessageBoxButtons.OK,
                                     MessageBoxIcon.Information);
+                    return true;
                 }
 
             }
@@ -109,6 +127,7 @@ namespace Intelligent_Bank.Models_DB
                                 "Denied Entry",
                                 MessageBoxButtons.OK,
                                 MessageBoxIcon.Warning);
+                return false;
             }
         }
 
@@ -127,6 +146,10 @@ namespace Intelligent_Bank.Models_DB
 
                 if (user != null)
                 {
+                    this.UserID = user.UserID;
+                    this.FirstName = user.FirstName;
+                    this.LastName = user.LastName;
+                    this.PIN = user.PIN;
                     MessageBox.Show($"Welcome back, {user.FirstName}!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     return true;
                 }
